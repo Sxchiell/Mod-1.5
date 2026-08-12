@@ -1,0 +1,57 @@
+.box{
+    background-color: turquoise;
+    width: 200px;
+    height: 200px;
+    color: pink;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: pink;
+    padding: 3rem;
+}
+
+.container{
+    background-color: violet;
+    padding: 2rem;
+    max-width: 70%;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+figure img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.title{
+    margin: 1rem 0;
+    font-style:oblique;
+    &:hover{
+        color: blueviolet;
+    }
+
+    &::after{
+        content: "☕🍪";
+    }
+}
+
+.paragrahp{
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    line-height: 1.6;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
